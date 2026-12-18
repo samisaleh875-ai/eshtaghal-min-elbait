@@ -1,0 +1,32 @@
+{
+  "name": "اشتغل من البيت — فرص شغل حقيقية تتعمل من البيت",
+  "short_name": "اشتغل من البيت",
+  "description": "دليل عملي للناس اللي مضطرة تشتغل وهي في السرير: مهارات، أدوات مجانية، وخطوات لأول عميل يدفعلك.",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "/?src=app",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#f6f2e8",
+  "theme_color": "#a9824c",
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

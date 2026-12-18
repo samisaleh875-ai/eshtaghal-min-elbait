@@ -1,0 +1,72 @@
+{
+ "base": "https://eshtaghal-min-elbait.pages.dev",
+ "built_at": "2026-12-17",
+ "files": [
+  {
+   "path": "contact/index.html",
+   "size": 3972,
+   "sha256": "b38f503777506259aeed214d51cf5af053119de6afcda5f947092f88b526e008"
+  },
+  {
+   "path": "counter.js",
+   "size": 9140,
+   "sha256": "5a8e2b24eb87a5bc01505d38de6d41e432a6ad6cd7642fd91f394e514b6fc47b"
+  },
+  {
+   "path": "download/eshtaghal-min-elbait.apk",
+   "size": 2593841,
+   "sha256": "75587a56640711c59c3143e808f535f6c41c3f2f56f931f7302eb6e319dac74d"
+  },
+  {
+   "path": "earn",
+   "size": 15137,
+   "sha256": "a294a1a52135fe9b453318b925bd09225fc8cc3a722e2a1302f76a54093a6dd5"
+  },
+  {
+   "path": "en/index.html",
+   "size": 30298,
+   "sha256": "c7035dbec82e8b7b51c673a5f1d57de1692806b69253a9047eef308625981b32"
+  },
+  {
+   "path": "index.html",
+   "size": 54818,
+   "sha256": "2b59a5ae8b252824f2ef5b8def9114b003ed9800dde337904a8588a2f7f5a77c"
+  },
+  {
+   "path": "learn",
+   "size": 16781,
+   "sha256": "f59b10536066674e9c16deef265bef088313071a8ad38308482bb0204734d377"
+  },
+  {
+   "path": "privacy/index.html",
+   "size": 4809,
+   "sha256": "4d5a26db1b37a83939afb355b13d82d42e71039eceeacda01f920176dadc1238"
+  },
+  {
+   "path": "sami-header.js",
+   "size": 12224,
+   "sha256": "8349c8284974388f23fa8272d32940c37d80bd18ca5e1fc670ced5a75180fd95"
+  },
+  {
+   "path": "sami-nav.js",
+   "size": 5221,
+   "sha256": "6c4e2aca922866fc6a180bec7d296cb5a43c5da8e2e756f5e23232c1e1b409bb"
+  },
+  {
+   "path": "sites",
+   "size": 6207,
+   "sha256": "2d958e430bd71f80dcba51c73d18fd18fe32c0a24c6206595888396d1de83a86"
+  },
+  {
+   "path": "terms/index.html",
+   "size": 4614,
+   "sha256": "8ee77f81c5807ea0116f8e2399405a185ea77f6217b37ad986d9df588da03002"
+  },
+  {
+   "path": "tools",
+   "size": 16877,
+   "sha256": "ff380f37b01a2e5d7d4bd2a18654a50c74aeef17620ff713a85465ba399e7e47"
+  }
+ ],
+ "failed": []
+}
