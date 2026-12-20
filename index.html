@@ -5,19 +5,19 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>اشتغل من البيت — فرص شغل حقيقية تتعمل من البيت</title>
-<meta name="description" content="اشتغل من البيت: دليل عربي عملي للناس اللي مضطرة تشتغل وهي في السرير. مهارة تتعلمها من موبايلك، أدوات مجانية، وخطوات واضحة لأول عميل يدفعلك — وكلام صريح عن الفلوس اللي بتوصل فودافون كاش فعلًا.">
+<meta name="description" content="اشتغل من البيت: دليل عربي عملي لمن يعمل من المنزل. مهارة تتعلمها من موبايلك، أدوات مجانية، وخطوات واضحة لأول عميل يدفعلك — وكلام صريح عن الفلوس اللي بتوصل فودافون كاش فعلًا.">
 <meta name="theme-color" content="#a9824c">
 <meta property="og:title" content="اشتغل من البيت — فرص شغل حقيقية تتعمل من البيت">
-<meta property="og:description" content="مهارة تتعلمها وانت في السرير، أدوات مجانية، وأول خطوة لأول عميل يدفعلك. وكلام صريح عن الفلوس.">
+<meta property="og:description" content="مهارة تتعلمها من المنزل، أدوات مجانية، وأول خطوة لأول عميل يدفع لك. وكلام صريح عن الفلوس.">
 <meta property="og:type" content="website">
-<meta property="og:image" content="https://eshtaghal-min-elbait.pages.dev/og.png">
+<meta property="og:image" content="https://eshtaghal-min-elbait.pages.dev/brand/eshtaghal-v1/og.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="اشتغل من البيت — فرص شغل حقيقية تتعمل من البيت">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="https://eshtaghal-min-elbait.pages.dev/og.png">
-<link rel="icon" href="icon.svg" type="image/svg+xml">
-<link rel="apple-touch-icon" href="icon-192.png">
+<meta name="twitter:image" content="https://eshtaghal-min-elbait.pages.dev/brand/eshtaghal-v1/og.jpg">
+
+
 <link rel="manifest" href="manifest.webmanifest">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
@@ -29,15 +29,329 @@
 <link rel="alternate" hreflang="x-default" href="/">
 <link rel="stylesheet" href="style.css?v=10">
 <link rel="stylesheet" href="jq-brand.css">
-</head>
+<link rel="stylesheet" href="/sami-themes.css">
+<link rel="stylesheet" href="/sami-icons.css">
+<link rel="icon" href="/brand/eshtaghal-v1/favicon.ico" sizes="16x16 32x32 48x48 64x64"><link rel="apple-touch-icon" href="/brand/eshtaghal-v1/apple-touch-icon.png"><link rel="stylesheet" href="/brand/eshtaghal-v1/header.css"></head>
 <body>
+<style>/* ===== الهيدر المعياري — الأنماط =====
+   الأيقونات: Lucide · 22px · لون واحد · بدون بيلّات ولا خلفيات.
+   متغيّرات الموقع تُمرَّر من :root (--std-brand). */
+:root{--std-brand:#0e7490;--std-ink:#14212a;--std-line:#dde7ea;--std-paper:#fffdf7;--std-bar-track:#e8e3d8}
+
+.stdhdr{
+  position:sticky;top:0;z-index:60;display:flex;flex-wrap:nowrap;align-items:center;gap:10px;
+  justify-content:space-between;padding:8px 12px;background:var(--std-brand);color:#fff;
+  direction:rtl;box-sizing:border-box;width:100%;
+}
+.stdhdr-right{display:flex;align-items:center;gap:10px;min-width:0}
+.stdhdr-left{display:flex;align-items:center;gap:6px;margin-inline-start:auto}
+.stdhdr-name{color:#fff;text-decoration:none;font-weight:800;font-size:19px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+
+.stdhdr-btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:6px;
+  width:36px;height:36px;min-width:36px;padding:0;border:0;background:none;
+  color:#fff;cursor:pointer;border-radius:8px;
+}
+.stdhdr-btn svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.stdhdr-btn:hover{background:rgba(255,255,255,.12)}
+.stdhdr-btn:focus-visible{outline:2px solid #fff;outline-offset:2px}
+
+.stdhdr-fav{width:auto;min-width:auto;padding:0 10px;font:inherit;font-size:15px;font-weight:700}
+.stdhdr-fav svg{width:19px;height:19px}
+
+.stdhdr-colors img{width:26px;height:26px;border-radius:7px;display:block}
+.stdhdr-colors{padding:0}
+
+.stdhdr-search{
+  flex:0 0 auto;display:flex;align-items:center;gap:8px;background:var(--std-paper);
+  border-radius:12px;padding:0 10px;height:40px;min-width:220px;max-width:46vw;
+}
+.stdhdr-search button{display:flex;align-items:center;justify-content:center;width:26px;height:26px;border:0;background:none;color:var(--std-brand);cursor:pointer;padding:0}
+.stdhdr-search svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.stdhdr-search input{flex:1 1 auto;min-width:0;border:0;background:none;font:inherit;font-size:16px;color:var(--std-ink);padding:0}
+.stdhdr-search input:focus{outline:none}
+
+/* الشريط المرسوم: 16px على اليمين، سهم فوق + تراك + سهم تحت */
+#stdBar{
+  position:fixed;right:0;top:0;bottom:0;width:16px;z-index:2147483000;
+  display:none;flex-direction:column;align-items:stretch;
+  background:var(--std-bar-track);pointer-events:auto;
+}
+#stdBar button{
+  height:16px;width:16px;padding:0;border:0;background:var(--std-bar-track);
+  color:var(--std-brand);display:flex;align-items:center;justify-content:center;cursor:pointer;
+}
+#stdBar button svg{width:10px;height:10px;fill:none;stroke:currentColor;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+#stdTrack{position:relative;flex:1 1 auto;width:16px}
+#stdThumb{
+  position:absolute;left:2px;right:2px;top:0;height:40px;border-radius:7px;
+  background:var(--std-brand);will-change:transform;
+}
+@media (pointer:coarse){#stdBar{display:none!important}}
+
+/* قايمة الألوان */
+#stdSheet{position:fixed;inset:0;background:rgba(10,20,26,.45);display:none;z-index:2147483001;align-items:center;justify-content:center;padding:16px}
+#stdSheet.on{display:flex}
+.stdsheet-box{background:#fff;border-radius:16px;padding:16px;width:100%;max-width:360px;direction:rtl;font-family:inherit}
+.stdsheet-box h3{margin:0 0 12px;font-size:19px;color:#14212a}
+.stdsheet-opts{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.stdopt{padding:12px 10px;border:1.5px solid #dde7ea;border-radius:12px;background:#fff;font:inherit;font-size:16px;color:#14212a;cursor:pointer}
+.stdopt:hover{border-color:var(--std-brand)}
+.stdclose{margin-top:12px;width:100%;padding:10px;border:0;border-radius:12px;background:var(--std-brand);color:#fff;font:inherit;font-weight:700;cursor:pointer}
+
+/* قايمة اللغات */
+.stdlangmenu{position:fixed;top:56px;left:12px;background:#fff;border:1px solid #dde7ea;border-radius:12px;padding:6px;display:none;z-index:2147483000;direction:rtl;box-shadow:0 6px 24px rgba(0,0,0,.15)}
+.stdlangmenu.on{display:block}
+.stdlangmenu a{display:block;padding:8px 14px;color:#14212a;text-decoration:none;border-radius:8px;font-size:16px}
+.stdlangmenu a:hover{background:#eef7f8}
+
+@media (max-width:600px){
+  .stdhdr{flex-wrap:wrap;gap:8px}
+  .stdhdr-search{order:3;flex:1 1 100%;max-width:none}
+  .stdhdr-name{font-size:17px}
+  .stdhdr-fav span{display:none}
+}
+
+.stdhdr{color:#fff}.stdhdr *{--std-ink:#fff}
+.stdbar{color:#0b1d27}
+/* لوحات ألوان الهيدر بس — ممنوع تلمس متغيّرات الموقع (--bg/--txt/--mut) */
+html[data-std-theme="bronze"] .stdhdr{--std-brand:#5a3418;background:#5a3418!important}
+html[data-std-theme="gold"] .stdhdr{--std-brand:#8a6a12;background:#8a6a12!important}
+html[data-std-theme="emerald"] .stdhdr{--std-brand:#14624a;background:#14624a!important}
+html[data-std-theme="sky"] .stdhdr{--std-brand:#17607e;background:#17607e!important}
+</style>
+<script>window.STDHDR={name:'اشتغل من البيت',icon:'/brand/eshtaghal-v1/apple-touch-icon.png',search:'',index:'/',install:'/download/eshtaghal-min-elbait.apk',themeKey:'eh_theme'};</script>
+<!-- ===== الهيدر المعياري — جَنَّة القُرءَان =====
+     بيتغيّر منه بس: اسم الموقع · رابط الأيقونة · رابط المفضلة · رابط البحث.
+     الأيقونات كلها من Lucide بمساراتها الأصلية — ممنوع ترسم أي أيقونة بإيدك. -->
+<header class="stdhdr" id="stdHeader" style="background:#0b1d27;color:#fff">
+  <div class="stdhdr-right">
+    <a class="stdhdr-name" href="/">اشتغل من البيت</a>
+    <button class="stdhdr-btn stdhdr-fav" id="stdFav" type="button" aria-label="أضف للمفضلة" title="أضف للمفضلة">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16z"/></svg>
+      <span>أضف للمفضلة</span>
+    </button>
+  </div>
+
+  <nav class="stdhdr-left" aria-label="أدوات الموقع">
+    <button class="stdhdr-btn" id="stdIndex" type="button" aria-label="فهرس" title="فهرس">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 6h13M8 12h13M8 18h13M3 6h.01M3 12h.01M3 18h.01"/></svg>
+    </button>
+    <!-- أيقونة الألوان = أيقونة الموقع اللي سامي بعتها — ممنوع التغيير -->
+    <button class="stdhdr-btn stdhdr-colors" id="stdColors" type="button" aria-label="الألوان" title="الألوان">
+      <img src="/brand/eshtaghal-v1/apple-touch-icon.png" alt="">
+    </button>
+    <button class="stdhdr-btn" id="stdLang" type="button" aria-label="اللغات" title="اللغات">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 8 6 6"/><path d="m4 14 6-6 2-3"/><path d="M2 5h12"/><path d="M7 2h1"/><path d="m22 22-5-10-5 10"/><path d="M14 18h6"/></svg>
+    </button>
+    <button class="stdhdr-btn" id="stdShare" type="button" aria-label="مشاركة" title="مشاركة">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.6 13.5 6.8 4M15.4 6.5l-6.8 4"/></svg>
+    </button>
+    <button class="stdhdr-btn" id="stdInstall" type="button" aria-label="تثبيت التطبيق" title="تثبيت التطبيق">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg>
+    </button>
+  </nav>
+
+</header>
+
+<!-- الشريط المرسوم: تراك رأسي فيه سهم فوق وسهم تحت والزرار في النص -->
+<div id="stdBar" aria-hidden="true">
+  <button type="button" id="stdUp" aria-label="لأعلى">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m18 15-6-6-6 6"/></svg>
+  </button>
+  <div id="stdTrack"><i id="stdThumb"></i></div>
+  <button type="button" id="stdDown" aria-label="لأسفل">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+  </button>
+</div>
+
+<script>/* ===== الهيدر المعياري — السلوك =====
+   المتغيّرات (تتحدد قبل تحميل الملف):
+   window.STDHDR = {
+     name:'جَنَّة القُرءَان', icon:'/brand/jannat-v1/icon-192.png',
+     search:'/search.html', index:'/quran/', install:'/apps.html',
+     themeKey:'jq_theme', palettes:{bronze:'برونزي',gold:'ذهبي',emerald:'زمردي',sky:'سماوي'}
+   }; */
+(function () {
+  'use strict';
+  var C = window.STDHDR || {};
+  var KEY = C.themeKey || 'jq_theme';
+  var PAL = C.palettes || { bronze: 'برونزي', gold: 'ذهبي', emerald: 'زمردي', sky: 'سماوي' };
+  var $ = function (id) { return document.getElementById(id); };
+
+  /* 1) المفضلة */
+  var fav = $('stdFav');
+  if (fav) fav.addEventListener('click', function () {
+    var url = location.href, title = document.title;
+    if (window.sidebar && window.sidebar.addPanel) { window.sidebar.addPanel(title, url, ''); return; }
+    if (window.external && ('AddFavorite' in window.external)) { window.external.AddFavorite(url, title); return; }
+    alert('اضغط Ctrl+D لإضافة الصفحة للمفضلة');
+  });
+
+  /* 2) الفهرس */
+  var idx = $('stdIndex');
+  if (idx) idx.addEventListener('click', function () { location.href = C.index || '/quran/'; });
+
+  /* 3) الألوان — قايمة الألوان، والاختيار محفوظ */
+  var STDATTR = 'data-std-theme';
+  function currentTheme() { try { return localStorage.getItem(KEY) || ''; } catch (e) { return ''; } }
+  function setTheme(k) {
+    if (k) document.documentElement.setAttribute(STDATTR, k);
+    else document.documentElement.removeAttribute(STDATTR);
+    try { if (k) localStorage.setItem(KEY, k); else localStorage.removeItem(KEY); } catch (e) {}
+  }
+  setTheme(currentTheme());
+  var colorsBtn = $('stdColors');
+  var sheet = null;
+  function buildSheet() {
+    if (sheet) return sheet;
+    sheet = document.createElement('div');
+    sheet.id = 'stdSheet';
+    sheet.setAttribute('role', 'dialog');
+    sheet.setAttribute('aria-label', 'لون الموقع');
+    var html = '<div class="stdsheet-box"><h3>لون الموقع</h3><div class="stdsheet-opts">';
+    Object.keys(PAL).forEach(function (k) {
+      html += '<button type="button" class="stdopt" data-k="' + k + '"><span>' + PAL[k] + '</span></button>';
+    });
+    html += '<button type="button" class="stdopt" data-k=""><span>لون الموقع</span></button>';
+    html += '</div><button type="button" class="stdclose">إغلاق</button></div>';
+    sheet.innerHTML = html;
+    document.body.appendChild(sheet);
+    sheet.addEventListener('click', function (e) { if (e.target === sheet) sheet.classList.remove('on'); });
+    sheet.querySelector('.stdclose').addEventListener('click', function () { sheet.classList.remove('on'); });
+    sheet.querySelectorAll('.stdopt').forEach(function (b) {
+      b.addEventListener('click', function () { setTheme(b.dataset.k); sheet.classList.remove('on'); });
+    });
+    return sheet;
+  }
+  if (colorsBtn) colorsBtn.addEventListener('click', function () { buildSheet().classList.add('on'); });
+
+  /* 4) اللغات */
+  var lang = $('stdLang');
+  if (lang) lang.addEventListener('click', function () {
+    var langs = C.langs || { ar: 'العربية', en: 'English', fr: 'Français', id: 'Bahasa' };
+    var box = $('stdLangMenu');
+    if (!box) {
+      box = document.createElement('div');
+      box.id = 'stdLangMenu';
+      box.className = 'stdlangmenu';
+      box.innerHTML = Object.keys(langs).map(function (k) {
+        return '<a href="?lang=' + k + '">' + langs[k] + '</a>';
+      }).join('');
+      document.body.appendChild(box);
+    }
+    box.classList.toggle('on');
+  });
+
+  /* 5) مشاركة */
+  var share = $('stdShare');
+  if (share) share.addEventListener('click', function () {
+    var data = { title: document.title, url: location.href };
+    if (navigator.share) { navigator.share(data).catch(function () {}); return; }
+    if (navigator.clipboard) navigator.clipboard.writeText(location.href).then(function () { alert('تم نسخ الرابط'); });
+  });
+
+  /* 6) تثبيت التطبيق */
+  var deferred = null;
+  window.addEventListener('beforeinstallprompt', function (e) { e.preventDefault(); deferred = e; });
+  var inst = $('stdInstall');
+  if (inst) inst.addEventListener('click', function () {
+    if (deferred) { deferred.prompt(); deferred = null; return; }
+    location.href = C.install || '/apps.html';
+  });
+
+  /* 7) البحث */
+  var form = $('stdSearchForm');
+  if (form) {
+    form.action = C.search || '/search.html';
+    form.addEventListener('submit', function (e) {
+      var q = ($('stdQ').value || '').trim();
+      if (!q) { e.preventDefault(); return; }
+      form.action = (C.search || '/search.html') + '?q=' + encodeURIComponent(q);
+    });
+  }
+
+  /* 8) الشريط المرسوم: سهم فوق + تراك + سهم تحت */
+  var bar = $('stdBar'), thumb = $('stdThumb'), track = $('stdTrack');
+  if (bar && thumb && track) {
+    var raf = 0;
+    function upd() {
+      raf = 0;
+      var d = document.documentElement, vh = window.innerHeight, sh = d.scrollHeight;
+      if (sh <= vh + 2) { bar.style.display = 'none'; return; }
+      bar.style.display = 'flex';
+      var trackH = track.clientHeight || (vh - 32);
+      var h = Math.max(40, Math.round(trackH * vh / sh));
+      thumb.style.height = h + 'px';
+      var max = sh - vh, y = Math.min(max, Math.max(0, window.scrollY || d.scrollTop));
+      thumb.style.transform = 'translateY(' + Math.round(y / max * (trackH - h)) + 'px)';
+    }
+    function q() { if (!raf) raf = requestAnimationFrame(upd); }
+    window.addEventListener('scroll', q, { passive: true });
+    window.addEventListener('resize', q);
+    window.addEventListener('load', q);
+    setTimeout(q, 300); setTimeout(q, 1200); q();
+    $('stdUp').addEventListener('click', function () { window.scrollBy({ top: -window.innerHeight * 0.9, behavior: 'smooth' }); });
+    $('stdDown').addEventListener('click', function () { window.scrollBy({ top: window.innerHeight * 0.9, behavior: 'smooth' }); });
+  }
+})();
+</script>
+<style id="eshtaghal-stdhdr">
+header.top{display:none!important}
+.stdbar{color:#12333a}
+.stdhdr{background:#12333a!important;color:#fff!important;border-bottom:1px solid rgba(255,255,255,.10)}
+.stdhdwrap{}
+.stdhdr{flex-wrap:wrap!important;padding:8px 14px!important}
+.stdhdr-right{order:1!important}
+.stdhdr-left{order:2!important;margin-inline-start:auto}
+.stdhdr-name{max-width:52vw!important;font-size:17px!important;padding-inline-end:4px!important;white-space:nowrap!important;overflow:hidden!important;text-overflow:ellipsis!important}
+@media (max-width:430px){.stdhdr-btn{width:34px;height:34px}.stdhdr-left{gap:4px}.stdhdr-name{font-size:15px!important;max-width:40vw!important}}
+@media (max-width:520px){.stdhdr{padding-right:28px!important}}
+@media (min-width:521px){.stdhdr{padding-right:24px!important}}
+sami-a11y{top:calc(var(--std-hdr-h,0px) + 12px)!important}
+html[data-std-theme="bronze"] .stdhdr{--std-brand:#5a3418;background:#5a3418!important}
+html[data-std-theme="gold"] .stdhdr{--std-brand:#8a6a12;background:#8a6a12!important}
+html[data-std-theme="emerald"] .stdhdr{--std-brand:#14624a;background:#14624a!important}
+html[data-std-theme="sky"] .stdhdr{--std-brand:#17607e;background:#17607e!important}
+#stdNavSheet{position:fixed;inset:0;background:rgba(8,18,14,.6);display:none;z-index:2147483001;align-items:flex-start;justify-content:center;padding:56px 14px 14px}
+#stdNavSheet.on{display:flex}
+#stdNavSheet .box{background:#12333a;border:1px solid rgba(255,255,255,.14);border-radius:16px;padding:10px;width:100%;max-width:380px;direction:rtl}
+#stdNavSheet a{display:block;padding:13px 14px;color:#fff;text-decoration:none;border-radius:10px;font-size:17px;font-weight:600}
+#stdNavSheet a:hover{background:rgba(255,255,255,.10)}
+#stdNavSheet .x{margin-top:6px;width:100%;padding:11px;border:0;border-radius:11px;background:#c9a227;color:#1b1200;font:inherit;font-weight:800;cursor:pointer}
+</style>
+<script>
+(function(){
+  var NAV=[['الرئيسية','/'],['المهارات','/learn'],['الأدوات','/tools'],['أول عميل','/earn'],['قاموس','/#terms'],['مواقع تانية','/sites']];
+  var sheet=null;
+  function build(){
+    if(sheet) return sheet;
+    sheet=document.createElement('div'); sheet.id='stdNavSheet';
+    sheet.setAttribute('role','dialog'); sheet.setAttribute('aria-label','فهرس الموقع');
+    var h='<div class="box">';
+    NAV.forEach(function(p){ h+='<a href="'+p[1]+'">'+p[0]+'</a>'; });
+    h+='<button type="button" class="x">إغلاق</button></div>';
+    sheet.innerHTML=h; document.body.appendChild(sheet);
+    sheet.addEventListener('click',function(e){ if(e.target===sheet) sheet.classList.remove('on'); });
+    sheet.querySelector('.x').addEventListener('click',function(){ sheet.classList.remove('on'); });
+    sheet.querySelectorAll('a').forEach(function(a){ a.addEventListener('click',function(){ sheet.classList.remove('on'); }); });
+    return sheet;
+  }
+  var idx=document.getElementById('stdIndex');
+  if(idx){ idx.title='فهرس'; idx.setAttribute('aria-label','فهرس الموقع');
+    idx.addEventListener('click',function(e){ e.preventDefault(); e.stopImmediatePropagation(); build().classList.add('on'); },true); }
+  function f(){var h=document.getElementById('stdHeader');if(!h)return;document.documentElement.style.setProperty('--std-hdr-h',Math.round(h.getBoundingClientRect().height)+'px');}
+  f(); window.addEventListener('load',f); window.addEventListener('resize',f); setTimeout(f,600);
+})();
+</script>
+
 
 
 <header class="top">
   <div class="barwrap">
     <div class="wrap bar">
       <a class="brand" href="/">
-        <img src="icon.svg" alt="" width="36" height="36">
+        <img class="eshtaghal-brand-mark" src="/brand/eshtaghal-v1/header.webp" alt="" width="36" height="36" decoding="async">
         <span class="bname">اشتغل من البيت</span>
       </a>
       <button class="ibtn" type="button" data-install hidden aria-label="تثبيت التطبيق">
@@ -71,7 +385,7 @@
   <div class="hero" id="home">
     <h1>اشتغل من البيت</h1>
     <p class="slogan">فرص شغل حقيقية تتعمل من البيت</p>
-    <p class="lead">دليل عملي للناس اللي مضطرة تشتغل وهي في السرير: مريض، أو بيساعد حد مريض، أو مش قادر يخرج من البيت. هنا هتلاقي مهارة تتعلمها من موبايلك، أدوات مجانية، وخطوات واضحة لأول عميل يدفعلك.</p>
+    <p class="lead">دليل عملي لمن يعمل من المنزل: من يرعى مريضًا، أو من يعاون مريضًا في بيته، أو من لا يستطيع الخروج من المنزل. هنا هتلاقي مهارة تتعلمها من موبايلك، أدوات مجانية، وخطوات واضحة لأول عميل يدفعلك.</p>
     <div class="warn">قبل أي حاجة: <b>الزيارات مش فلوس.</b> موقع بيجيب زوار لوحده ما بيدفعش فاتورة. اللي بيوصل كاش هو حد بيدفع مقابل شغل انت عملته. كل حاجة على الموقع ده ماشية على القاعدة دي.</div>
     <a class="cta" href="/#start">ابدأ من هنا — خطة أربع أسابيع</a>
     <a class="cta alt" href="download/eshtaghal-min-elbait.apk" download>حمّل التطبيق (APK)</a>
@@ -92,7 +406,7 @@
     </a>
     <a class="door" href="/learn">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 5h6a3 3 0 0 1 3 3v12a3 3 0 0 0-3-3H4z"/><path d="M20 5h-6a3 3 0 0 0-3 3v12a3 3 0 0 1 3-3h6z"/></svg>
-      <b>المهارات</b><small>8 مهارات تنفع من السرير، وإيه اللي ما ينفعش.</small>
+      <b>المهارات</b><small>ثماني مهارات تنفع من المنزل، وما لا ينفع منها.</small>
     </a>
     <a class="door" href="/tools">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 3v3M12 18v3M3 12h3M18 12h3M6 6l2 2M16 16l2 2M18 6l-2 2M8 16l-2 2"/></svg>
@@ -116,7 +430,7 @@
     <h2>التطبيق</h2>
     <p class="sub">نفس الموقع، بس كتطبيق على شاشة الموبايل. بتثبته مرة واحدة، وبعد كده بتفتحه من الأيقونة زي أي تطبيق تاني — وبيشتغل من غير إنترنت بعد أول فتحة.</p>
     <div class="appbox">
-      <img src="icon-192.png" alt="" width="72" height="72">
+      <img src="/brand/eshtaghal-v1/icon-192.png" alt="" width="72" height="72">
       <div>
         <b>اشتغل من البيت — أندرويد</b>
         <small>الإصدار 1.3 · حجم الملف 2.6 ميجا · أندرويد 5 وأحدث</small>
@@ -137,7 +451,7 @@
 
   <section id="start">
     <h2><span class="n">1</span>ابدأ من هنا — خطة أربع أسابيع</h2>
-    <p class="sub">الخطة مكتوبة بالترتيب. اقراها مرة، وبعدين اشتغل عليها أسبوع بأسبوع. لو أسبوع عدّى وانت تعبان، كمّل من اللي وقفت عنده — الشغل من السرير بيمشي على قد اليوم اللي انت فيه، مش على قد الجدول.</p>
+    <p class="sub">الخطة مكتوبة بالترتيب. اقراها مرة، وبعدين اشتغل عليها أسبوع بأسبوع. لو أسبوع عدّى وانت تعبان، كمّل من اللي وقفت عنده — العمل من المنزل يسير على قدر طاقتك في اليوم، لا على قدر الجدول.</p>
 
     <div class="card">
       <h3>الأسبوع الأول — اختار مهارة واحدة</h3>
@@ -187,7 +501,7 @@
   </section>
 
   <section id="skills">
-    <h2><span class="n">2</span>المهارات — إيه اللي ينفع من السرير</h2>
+    <h2><span class="n">2</span>المهارات — ما ينفع من المنزل</h2>
     <p class="sub">كل مهارة هنا بتتعلم بالسمع والكتابة، من موبايل أو كمبيوتر، من غير مجهود بدني. اختار واحدة بس في الأول.</p>
 
     <div class="card">
@@ -239,7 +553,7 @@
     </div>
 
     <div class="card">
-      <h3>مش مناسبة من السرير</h3>
+      <h3>غير مناسبة للعمل من المنزل</h3>
       <ul>
         <li>التصوير والفيديو اللي بيحتاج حركة ومكان.</li>
         <li>التوصيل وأي شغل بيحتاج تنقّل.</li>
@@ -570,7 +884,7 @@
     <h2><span class="n">10</span>قصص</h2>
 
     <div class="plain">
-      <b>حكاية الموقع:</b> اتعمل من تجربة حقيقية. صاحبه قعد سنين يدور على شغل يقدر يعمله وهو مش قادر يقوم من السرير. جرّب منصات، واتعلم مهارات، واكتشف إن أصعب حاجة مش المهارة — أصعب حاجة إنك تبدأ وانت تعبان. عشان كده كل حاجة هنا مكتوبة بالطريقة دي: خطوة واحدة في اليوم، من غير كلام كبير.
+      <b>حكاية الموقع:</b> اتعمل من تجربة حقيقية. صاحبه أمضى سنوات يبحث عن عمل يستطيع أداءه من المنزل. جرّب منصات، واتعلم مهارات، واكتشف إن أصعب حاجة مش المهارة — أصعب حاجة إنك تبدأ وانت تعبان. عشان كده كل حاجة هنا مكتوبة بالطريقة دي: خطوة واحدة في اليوم، من غير كلام كبير.
     </div>
 
     <h3 class="h3b">إزاي تفرّق بين قصة حقيقية وقصة بتبيعلك حلم</h3>
@@ -613,10 +927,11 @@
 
 </main>
 
-<footer class="sami-f" dir="rtl" data-sami-foot="1"><a class="sami-f-apk" href="/download/eshtaghal-min-elbait.apk" download rel="noopener"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11"/><path d="M7.5 11.5 12 16l4.5-4.5"/><path d="M5 19.5h14"/></svg><span>تحميل التطبيق (APK)</span></a><div id="sami-counter" class="sami-f-counts" aria-live="polite"></div><nav class="sami-f-links" aria-label="روابط الموقع"><a href="/">الرئيسية</a><span class="sami-f-sep" aria-hidden="true">·</span><a href="/privacy/">سياسة الخصوصية</a><span class="sami-f-sep" aria-hidden="true">·</span><a href="/terms/">الشروط والأحكام</a><span class="sami-f-sep" aria-hidden="true">·</span><a href="/contact/">اتصل بنا</a><span class="sami-f-sep" aria-hidden="true">·</span><a href="https://sami-links.pages.dev/" target="_blank" rel="noopener">روابطي</a></nav><div class="sami-f-copy">© سامي صالح — جميع الحقوق محفوظة</div></footer><style id="sami-foot-css">.sami-f{display:block;background:#f6f2e8;color:#5f6f67;padding:26px 16px 104px;text-align:center;font-size:15px;line-height:1.9;border-top:1px solid rgba(0,0,0,.10);box-sizing:border-box;font-family:inherit}.sami-f *{box-sizing:border-box}.sami-f a{color:inherit;text-decoration:none;opacity:.92}.sami-f a:hover,.sami-f a:focus-visible{opacity:1;text-decoration:underline}.sami-f-apk{display:inline-flex;align-items:center;justify-content:center;gap:8px;margin:0 auto 14px;padding:11px 20px;border-radius:12px;border:1px solid rgba(0,0,0,.22);background:rgba(0,0,0,.04);font-weight:700;color:inherit;text-decoration:none;line-height:1.2;max-width:100%}.sami-f-apk:hover{text-decoration:none;opacity:1}.sami-f-counts{min-height:1.9em;font-size:14px;opacity:.85;margin:0 0 6px}.sami-f-links{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:2px 4px;margin:8px 0 0}.sami-f-sep{opacity:.45;padding:0 3px}.sami-f-copy{margin-top:12px;font-size:13.5px;opacity:.8}@media(max-width:420px){.sami-f{padding:22px 12px 104px;font-size:14px}.sami-f-links{font-size:13.5px}}</style>
+<footer class="sami-f" dir="rtl" data-sami-foot="1"><a class="sami-f-apk" href="/download/eshtaghal-min-elbait.apk" download rel="noopener"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11"/><path d="M7.5 11.5 12 16l4.5-4.5"/><path d="M5 19.5h14"/></svg><span>تحميل التطبيق (APK)</span></a><div id="sami-counter" class="sami-f-counts" aria-live="polite"></div><nav class="sami-f-links" aria-label="روابط الموقع"><a href="/">الرئيسية</a><span class="sami-f-sep" aria-hidden="true">·</span><a href="/privacy/">سياسة الخصوصية</a><span class="sami-f-sep" aria-hidden="true">·</span><a href="/terms/">الشروط والأحكام</a><span class="sami-f-sep" aria-hidden="true">·</span><a href="/contact/">اتصل بنا</a><span class="sami-f-sep" aria-hidden="true">·</span><a href="https://rawabti.pages.dev/" target="_blank" rel="noopener">روابطي</a></nav><div class="sami-f-copy">© سامي صالح — جميع الحقوق محفوظة</div><div class="samisites" style="font-size:12px;opacity:.78;line-height:2;margin-top:10px;text-align:center"></div></footer><style id="sami-foot-css">.sami-f{display:block;background:#f6f2e8;color:#5f6f67;padding:26px 16px 104px;text-align:center;font-size:15px;line-height:1.9;border-top:1px solid rgba(0,0,0,.10);box-sizing:border-box;font-family:inherit}.sami-f *{box-sizing:border-box}.sami-f a{color:inherit;text-decoration:none;opacity:.92}.sami-f a:hover,.sami-f a:focus-visible{opacity:1;text-decoration:underline}.sami-f-apk{display:inline-flex;align-items:center;justify-content:center;gap:8px;margin:0 auto 14px;padding:11px 20px;border-radius:12px;border:1px solid rgba(0,0,0,.22);background:rgba(0,0,0,.04);font-weight:700;color:inherit;text-decoration:none;line-height:1.2;max-width:100%}.sami-f-apk:hover{text-decoration:none;opacity:1}.sami-f-counts{min-height:1.9em;font-size:14px;opacity:.85;margin:0 0 6px}.sami-f-links{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:2px 4px;margin:8px 0 0}.sami-f-sep{opacity:.45;padding:0 3px}.sami-f-copy{margin-top:12px;font-size:13.5px;opacity:.8}@media(max-width:420px){.sami-f{padding:22px 12px 104px;font-size:14px}.sami-f-links{font-size:13.5px}}</style>
 
 <script src="app.js?v=6" defer></script>
 <script src="tools.js?v=2" defer></script>
-<script src="/sami-nav.js" data-bg="#f6f2e8" data-fg="#5f6f67" data-bd="#e2dccb" data-btn="#fffdf8" defer></script><script src="/sami-header.js" data-site="eshtaghal" data-apk="/download/eshtaghal-min-elbait.apk" data-hide="header .ibtn" data-langs="ar:العربية:/,en:English:/en/" defer></script><script defer src="sami-a11y.js?v=2.3"></script><script src="/counter.js?v=1" defer></script>
-</body>
+<script src="/sami-nav.js" data-bg="#f6f2e8" data-fg="#5f6f67" data-bd="#e2dccb" data-btn="#fffdf8" defer></script><script defer src="sami-a11y-3.js"></script><script src="/counter.js?v=5" defer></script>
+<script src="/sami-icons.js" defer></script>
+<script src="/sami-colors.js" defer></script></body>
 </html>

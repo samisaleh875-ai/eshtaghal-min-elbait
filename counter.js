@@ -9,27 +9,35 @@
    مفيش أي سكربت أو خدمة طرف تالت. */
 (function () {
   'use strict';
+  if (window.__samiCounter) return;
+  window.__samiCounter = 1;
 
   var SITE = 'eshtaghal';
   var BASE = 'https://sami-counters.samisaleh875.workers.dev/api/count';
   var VURL = BASE + '?site=' + SITE;
   var DURL = BASE + '?site=' + SITE + '-dl';
-  var DEF = { v: 96, t: 0, dl: 1 };          /* النسخة الستاتيك — تتحدث مع كل نشر */
+  var DEF = { v: null, t: null, dl: null };  /* مفيش أرقام احتياطية: الشريط مايظهرش غير لما يوصل رقم حقيقي */
   var LS = 'sc_counts_v1';
   var KEY = 'sc_internal';
 
   function day() {
     try { return new Date(Date.now() + 7200000).toISOString().slice(0, 10); } catch (e) { return ''; }
   }
+  function slot() {
+    try { return new Date(Date.now() + 7200000).toISOString().slice(0, 13); } catch (e) { return ''; }
+  }
   function num(n) {
     var v = Number(n || 0) || 0;
-    try { return v.toLocaleString('en-US'); } catch (e) { return String(v); }
+    var s;
+    try { s = v.toLocaleString('en-US'); } catch (e) { s = String(v); }
+    try { if (lang() !== 'en') s = s.replace(/[0-9]/g, function (d) { return '٠١٢٣٤٥٦٧٨٩'.charAt(+d); }); } catch (e2) {}
+    return s;
   }
   function lang() {
     var l = '';
     try { l = (location.search.match(/[?&]lang=([a-zA-Z-]{2,5})/) || [])[1] || ''; } catch (e) {}
-    if (!l) { try { l = localStorage.getItem('sc_lang') || ''; } catch (e) {} }
     if (!l) { try { l = document.documentElement.getAttribute('lang') || ''; } catch (e) {} }
+    if (!l) { try { l = localStorage.getItem('sc_lang') || ''; } catch (e) {} }
     return String(l).slice(0, 2).toLowerCase() === 'en' ? 'en' : 'ar';
   }
   function hasFlag() {
@@ -54,15 +62,17 @@
     en: { v: 'Site visitors', t: 'Today', dl: 'App downloads' }
   };
 
-  var host = null;
+  var host = null, _gone = 0, FORCE_BODY = false;
   function box() {
     if (host && document.body.contains(host)) return host;
+    if (host && !document.body.contains(host)) { host = null; if (++_gone >= 2) FORCE_BODY = true; }
     var ex = document.getElementById('sami-counter');
     if (ex) { host = ex; try { host.classList.add('sami-counts'); } catch (e) {} return host; }
-    var foot = document.querySelector('footer.site .wrap') || document.querySelector('footer .wrap') || document.querySelector('footer');
+    var foot = FORCE_BODY ? document.body : (document.querySelector('footer.site .wrap') || document.querySelector('footer .wrap') || document.querySelector('footer') || document.body);
     if (!foot) return null;
     host = document.createElement('p');
     host.className = 'small muted sami-counts';
+    host.style.display = 'none';
     host.setAttribute('dir', 'rtl');
     var st = document.createElement('style');
     st.textContent = '.sami-counts{font-size:14.5px;line-height:2;margin:10px 0 4px;opacity:1;letter-spacing:0}'
@@ -86,6 +96,8 @@
     var v = (d && typeof d.v === 'number') ? d.v : DEF.v;
     var t = (d && typeof d.t === 'number') ? d.t : DEF.t;
     var dl = (d && typeof d.dl === 'number') ? d.dl : DEF.dl;
+    if (typeof v !== 'number' || typeof t !== 'number') { el.style.display = 'none'; return; }
+    el.style.display = '';
     el.innerHTML = '';
     function part(label, val, first) {
       if (!first) {
@@ -98,24 +110,30 @@
     }
     part(L.v, v, true);
     part(L.t, t, false);
-    part(L.dl, dl, false);
+    if (typeof dl === 'number') part(L.dl, dl, false);
     el.setAttribute('dir', lang() === 'en' ? 'ltr' : 'rtl');
   }
 
   var state = { v: DEF.v, t: DEF.t, dl: DEF.dl };
 
+  var TTL = 600000; /* الرقم يتجدد كل ١٠ دقايق */
   function cacheGet() {
     try {
       var raw = localStorage.getItem(LS);
       if (!raw) return null;
       var o = JSON.parse(raw);
-      if (!o || o.d !== day()) return null;
+      if (!o || o.d !== slot()) return null;
+      if (!o.ts) return null;
+      o.stale = (Date.now() - o.ts) > TTL;
       return o;
     } catch (e) { return null; }
   }
   function cacheSet() {
-    try { localStorage.setItem(LS, JSON.stringify({ d: day(), v: state.v, t: state.t, dl: state.dl })); } catch (e) {}
+    try { localStorage.setItem(LS, JSON.stringify({ d: slot(), ts: Date.now(), v: state.v, t: state.t, dl: state.dl })); } catch (e) {}
   }
+  var HITK = 'sc_hit_v1';
+  function hitToday() { try { return localStorage.getItem(HITK) === day(); } catch (e) { return false; } }
+  function markHit() { try { localStorage.setItem(HITK, day()); } catch (e) {} }
 
   function getJSON(url) {
     return fetch(url, { mode: 'cors', cache: 'no-store' })
@@ -128,35 +146,53 @@
     var real = (typeof d.real === 'number') ? d.real : (typeof d.views === 'number') ? d.views : null;
     if (real !== null) state.v = real;
     if (typeof d.today === 'number') state.t = d.today;
+    if (typeof d.installs === 'number' && d.installs > 0 && !(state.dl > 0)) state.dl = d.installs;
   }
 
   var TRY = 'sc_try_v1';
   function recentTry() {
-    try { var t = Number(localStorage.getItem(TRY) || 0); return (Date.now() - t) < 1800000; } catch (e) { return false; }
+    try { var t = Number(localStorage.getItem(TRY) || 0); return (Date.now() - t) < 300000; } catch (e) { return false; }
   }
   function markTry() { try { localStorage.setItem(TRY, String(Date.now())); } catch (e) {} }
+
+  function isBot() {
+    var ua = navigator.userAgent || '';
+    if (!ua || ua.length < 20) return true;
+    if (navigator.webdriver) return true;
+    return BOT.test(ua);
+  }
 
   function run() {
     paint(state);
     var c = cacheGet();
-    if (c) { state = { v: c.v, t: c.t, dl: c.dl }; paint(state); return; }
-    var ua = navigator.userAgent || '';
-    if (!ua || ua.length < 20 || navigator.webdriver || BOT.test(ua)) return;
-    if (recentTry()) return;
+    if (c) {
+      state = { v: c.v, t: c.t, dl: c.dl };
+      paint(state);
+      if (!c.stale) return;
+      if (isBot() || recentTry()) return;
+      markTry();
+      var i2 = hasFlag();
+      var h2 = !i2 && !hitToday();
+      getJSON((i2 || !h2) ? VURL + '&internal=1' : VURL + '&hit=1').then(function (d) { applyVisits(d); paint(state); cacheSet(); if (h2) markHit(); }, function () {});
+      getJSON(DURL + (i2 ? '&internal=1' : '')).then(function (d) { if (d && !d.error) { var n = (typeof d.downloads === 'number') ? d.downloads : (typeof d.total === 'number' ? d.total : null); if (n !== null && n > 0) { state.dl = n; paint(state); cacheSet(); } } }, function () {});
+      return;
+    }
+    if (isBot() || recentTry()) return;
     markTry();
 
     var internal = hasFlag();
-    var vq = internal ? VURL + '&internal=1' : VURL + '&hit=1';
+    var needHit = !internal && !hitToday();
+    var vq = (internal || !needHit) ? VURL + '&internal=1' : VURL + '&hit=1';
     var pending = 2;
     function done() {
       pending--;
-      if (pending <= 0) { paint(state); cacheSet(); }
+      if (pending <= 0) { paint(state); cacheSet(); if (needHit) markHit(); }
     }
     getJSON(vq).then(function (d) { applyVisits(d); done(); }, done);
     getJSON(DURL + (internal ? '&internal=1' : '')).then(function (d) {
       if (d && !d.error) {
         var n = (typeof d.downloads === 'number') ? d.downloads : (typeof d.total === 'number' ? d.total : null);
-        if (n !== null) state.dl = n;
+        if (n !== null && n > 0) state.dl = n;
       }
       done();
     }, done);
@@ -187,6 +223,9 @@
   function start() {
     try { run(); } catch (e) { try { paint(state); } catch (e2) {} }
   }
+  setInterval(function () {
+    try { if (!host || !document.body.contains(host)) { host = null; paint(state); } } catch (e) {}
+  }, 1500);
   var _tries = 0;
   function retry() {
     if (box()) { try { paint(state); } catch (e) {} return; }

@@ -233,3 +233,26 @@
     new MutationObserver(function () { rehide(); }).observe(document.body, { childList: true, subtree: true });
   } catch (e) {}
 })();
+/* sami-hb-inflow: الأزرار العايمة تدخل في التخطيط تحت الهيدر */
+
+(function(){
+  try{
+    var st=document.createElement('style'); st.id='sami-hb-inflow-css';
+    st.textContent='.sami-headbar{position:static!important;top:auto!important;left:auto!important;'
+      +'margin:8px 10px 4px!important;justify-content:flex-start!important;flex-wrap:wrap!important}'
+      +'.sami-headbar+.sami-langmenu{position:static!important;margin:0 10px 8px!important;max-width:none!important}';
+    (document.head||document.documentElement).appendChild(st);
+    function place(){
+      var bar=document.querySelector('.sami-headbar');
+      if(!bar||bar.dataset.inflow==='1') return;
+      var hdr=document.querySelector('header,.top,.site-header,.hdr,.headbar');
+      if(!hdr) return;
+      hdr.insertAdjacentElement('afterend', bar);
+      bar.dataset.inflow='1';
+      var lm=document.querySelector('.sami-langmenu');
+      if(lm){ bar.insertAdjacentElement('afterend', lm); }
+    }
+    place(); setTimeout(place,500); setTimeout(place,1500); setTimeout(place,3500);
+    window.addEventListener('load',place);
+  }catch(e){}
+})();
