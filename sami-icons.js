@@ -57,7 +57,31 @@
     for (k in FALLBACK) if (!out[k] || !out[k][1]) out[k] = FALLBACK[k];
     return out;
   }
-  function themeIcon() { return '<span class="si-site-logo-icon" aria-hidden="true"></span>'; }
+  function themeIcon() {
+    var _src = (function () {
+      try {
+        var m = document.querySelector('img[src*="/brand/"][src*="header.webp"]');
+        if (m) return m.getAttribute('src');
+        var l = document.querySelector('link[rel="apple-touch-icon"]') || document.querySelector('link[rel~="icon"]');
+        var h = l && (l.getAttribute('href') || '');
+        return (h && !/^data:/i.test(h)) ? h : null;
+      } catch (e) { return null; }
+    })();
+    if (_src) return '<img class="' + CSS + ' si-site-ico" src="' + _src + '" alt="" width="26" height="26" decoding="async" style="width:26px;height:26px;border-radius:7px;object-fit:cover;display:block">';
+    var pal = palettes(), seq = ORDER.filter(function (k) { return pal[k]; }).slice(0, 4);
+    /* أربع شرائح داخل المربع: كل شريحة بلون ثيم حقيقي، وبتتقري من theme.css */
+    var paths = [
+      'M12 3h4.6A4.4 4.4 0 0 1 21 7.4V12h-9z',
+      'M21 12v4.6A4.4 4.4 0 0 1 16.6 21H12v-9z',
+      'M12 21H7.4A4.4 4.4 0 0 1 3 16.6V12h9z',
+      'M3 12V7.4A4.4 4.4 0 0 1 7.4 3H12v9z'
+    ];
+    var shapes = seq.map(function (k, i) {
+      return '<path d="' + paths[i] + '" fill="' + pal[k][1] + '" stroke="none"/>';
+    }).join('');
+    return '<svg class="' + CSS + ' si-theme" viewBox="0 0 24 24" aria-hidden="true" focusable="false">' +
+      '<rect x="3" y="3" width="18" height="18" rx="5.2"/>' + shapes + '</svg>';
+  }
 
   function store() {
     try { return JSON.parse(localStorage.getItem('sami.a11y.v2')) || {}; } catch (e) { return {}; }
