@@ -29,29 +29,29 @@
   ],
   "max_requests": 400,
   "last_deploy": {
-    "at": "2026-12-21T17:21:28Z",
+    "at": "2026-12-21T17:25:41Z",
     "by": "deploy.mjs",
     "result": "success",
-    "deployment_id": "f9dc8d8a-a363-43b2-ab71-2b36fa0ce114",
-    "short_id": "f9dc8d8a",
-    "tree_hash": "ad5068444fc88847c9fb028eaec7ca6ede541102f252ca94d399deb491f0d98a",
+    "deployment_id": "56f71234-6c35-48d9-876c-8ea91b3065b7",
+    "short_id": "56f71234",
+    "tree_hash": "b6e0a2a96f150674088c1a0c6c91548efbd514432e904bcdb0e41aa63deaa4ac",
     "files": 67
   },
   "approved": {
-    "version": "f9dc8d8a-a363-43b2-ab71-2b36fa0ce114",
-    "commit": "f8c82dfe3508878307c8a46373a1a9af8b95b97a",
-    "tree_hash": "ad5068444fc88847c9fb028eaec7ca6ede541102f252ca94d399deb491f0d98a",
+    "version": "56f71234-6c35-48d9-876c-8ea91b3065b7",
+    "commit": "abcc366a3fd3bab4de33a6bffcf534116ca321b0",
+    "tree_hash": "b6e0a2a96f150674088c1a0c6c91548efbd514432e904bcdb0e41aa63deaa4ac",
     "files": 67,
-    "approved_at": "2026-12-21T17:21:28Z",
-    "snapshot": "/workspace/fix/eshtaghal-min-elbait/.deploy/approved/f8c82dfe3508/eshtaghal-min-elbait-f8c82dfe3508.tar.gz",
-    "deployment_id": "f9dc8d8a-a363-43b2-ab71-2b36fa0ce114",
+    "approved_at": "2026-12-21T17:25:41Z",
+    "snapshot": "/workspace/fix/eshtaghal-min-elbait/.deploy/approved/abcc366a3fd3/eshtaghal-min-elbait-abcc366a3fd3.tar.gz",
+    "deployment_id": "56f71234-6c35-48d9-876c-8ea91b3065b7",
     "approved_by": "deploy.mjs"
   },
   "last_check": {
-    "at": "2026-12-21T17:21:28Z",
+    "at": "2026-12-21T17:25:41Z",
     "result": "pass",
     "failures": 0,
-    "report": "/workspace/fix/eshtaghal-min-elbait/.deploy/reports/verify-2026-12-21T17-21-05.json",
-    "seconds_after_deploy": 14
+    "report": "/workspace/fix/eshtaghal-min-elbait/.deploy/reports/verify-2026-12-21T17-25-24.json",
+    "seconds_after_deploy": 8
   }
 }
