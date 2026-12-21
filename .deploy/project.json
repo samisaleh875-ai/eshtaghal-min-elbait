@@ -1,0 +1,39 @@
+{
+  "id": "eshtaghal-min-elbait",
+  "name_ar": "اشتغل من البيت",
+  "url": "https://eshtaghal-min-elbait.pages.dev",
+  "repo": "samisaleh875-ai/eshtaghal-min-elbait",
+  "platform": "cloudflare-pages",
+  "platform_project": "eshtaghal-min-elbait",
+  "branch": "main",
+  "deploy_root": ".",
+  "require": {
+    "core": [
+      "index.html",
+      "404.html",
+      "robots.txt",
+      "sitemap.xml"
+    ],
+    "dirs": [
+      "brand"
+    ],
+    "functions": false
+  },
+  "pages": [
+    "/"
+  ],
+  "api": [],
+  "widths": [
+    360,
+    1440
+  ],
+  "max_requests": 400,
+  "last_deploy": {
+    "at": "2026-12-21T15:20:14Z",
+    "by": "deploy.mjs",
+    "result": "refused_by_gate",
+    "note": "الشجرة ناقصة/فيه أخطاء — النشر اتمنع"
+  },
+  "approved": {},
+  "last_check": null
+}
