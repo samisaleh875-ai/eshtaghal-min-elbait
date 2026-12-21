@@ -1,8 +1,8 @@
 {
   "project": "eshtaghal-min-elbait",
-  "version": "63e6cab37a2d",
-  "commit": "63e6cab37a2da32bc718c973b3f71d2e2be3ea0b",
-  "tree_hash": "09d8cd11f8d160a42c5811c9652647cb485c79427d48c4e521f8dcaad279808d",
+  "version": "49d09daac31a",
+  "commit": "49d09daac31a9269bd6dc21366097852bdd518e3",
+  "tree_hash": "dcf21c61f721250e8638cb73aa448ffe77b457de318b1cafb3c9b16d11d7cda6",
   "files": [
     "404.html",
     "app.js",
@@ -57,6 +57,8 @@
     "sami-icons.js",
     "sami-nav.js",
     "sami-themes.css",
+    "sami-ui.css",
+    "sami-ui.js",
     "search.html",
     "sitemap.xml",
     "sites/index.html",
@@ -70,7 +72,7 @@
     "ur/en/index.html",
     "ur/index.html"
   ],
-  "approved_at": "2026-12-21T15:32:54Z",
+  "approved_at": "2026-12-21T17:14:51Z",
   "approved_by": "approve.mjs",
-  "snapshot": "/workspace/fix/eshtaghal-min-elbait/.deploy/approved/63e6cab37a2d/eshtaghal-min-elbait-63e6cab37a2d.tar.gz"
+  "snapshot": "/workspace/fix/eshtaghal-min-elbait/.deploy/approved/49d09daac31a/eshtaghal-min-elbait-49d09daac31a.tar.gz"
 }
