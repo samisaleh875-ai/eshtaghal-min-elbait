@@ -218,3 +218,5 @@ textarea#m-out{display:block;width:100%;margin-top:12px;padding:12px;font-family
 html[lang="en"] #sites .xcard:after{content:"Open the site ↗"}
 
 footer,footer *{font-size:max(16px,1em)!important}
+/* إصلاح تباين (ألوان فقط) — ٢١ ديسمبر ٢٠٢٦ */
+.appbox small, .out span, .muted{color:#5d6c64!important}
