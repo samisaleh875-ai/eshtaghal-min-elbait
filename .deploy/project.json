@@ -29,11 +29,29 @@
   ],
   "max_requests": 400,
   "last_deploy": {
-    "at": "2026-12-21T15:20:14Z",
+    "at": "2026-12-21T15:33:15Z",
     "by": "deploy.mjs",
-    "result": "refused_by_gate",
-    "note": "الشجرة ناقصة/فيه أخطاء — النشر اتمنع"
+    "result": "success",
+    "deployment_id": "a1985cd7-981c-4ae4-ad3f-0adfcae3a1fc",
+    "short_id": "a1985cd7",
+    "tree_hash": "09d8cd11f8d160a42c5811c9652647cb485c79427d48c4e521f8dcaad279808d",
+    "files": 65
   },
-  "approved": {},
-  "last_check": null
+  "approved": {
+    "version": "a1985cd7-981c-4ae4-ad3f-0adfcae3a1fc",
+    "commit": "63e6cab37a2da32bc718c973b3f71d2e2be3ea0b",
+    "tree_hash": "09d8cd11f8d160a42c5811c9652647cb485c79427d48c4e521f8dcaad279808d",
+    "files": 65,
+    "approved_at": "2026-12-21T15:33:15Z",
+    "snapshot": "/workspace/fix/eshtaghal-min-elbait/.deploy/approved/63e6cab37a2d/eshtaghal-min-elbait-63e6cab37a2d.tar.gz",
+    "deployment_id": "a1985cd7-981c-4ae4-ad3f-0adfcae3a1fc",
+    "approved_by": "deploy.mjs"
+  },
+  "last_check": {
+    "at": "2026-12-21T15:33:15Z",
+    "result": "pass",
+    "failures": 0,
+    "report": "/workspace/fix/eshtaghal-min-elbait/.deploy/reports/verify-2026-12-21T15-32-54.json",
+    "seconds_after_deploy": 12
+  }
 }
