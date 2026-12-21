@@ -1,0 +1,44 @@
+{
+  "project": "eshtaghal-min-elbait",
+  "root": "/workspace/fix/eshtaghal-min-elbait",
+  "started_at": "2026-12-21T18:15:35Z",
+  "steps": [
+    {
+      "name": "gate",
+      "at": "2026-12-21T18:15:35Z",
+      "code": 0,
+      "report": "/workspace/fix/eshtaghal-min-elbait/.deploy/reports/gate-2026-12-21T18-15-35.json"
+    },
+    {
+      "name": "previous",
+      "at": "2026-12-21T18:15:36Z",
+      "deployment": "f192acaf"
+    },
+    {
+      "name": "deploy",
+      "at": "2026-12-21T18:15:45Z",
+      "deployment_id": "698946d5-3443-4409-94a3-43fe996648fe",
+      "url": "https://698946d5.eshtaghal-min-elbait.pages.dev",
+      "short_id": "698946d5"
+    },
+    {
+      "name": "ready",
+      "at": "2026-12-21T18:15:45Z",
+      "ready": true,
+      "waited_s": 1
+    },
+    {
+      "name": "verify",
+      "at": "2026-12-21T18:15:56Z",
+      "code": 0,
+      "report": "/workspace/fix/eshtaghal-min-elbait/.deploy/reports/verify-2026-12-21T18-15-35.json"
+    }
+  ],
+  "result": "DEPLOYED",
+  "deployment_id": "698946d5-3443-4409-94a3-43fe996648fe",
+  "tree_hash": "24fc00da6cb430345b0022107706c89bf8d76c081d391f16520b6def44946ff6",
+  "files": 53,
+  "finished_at": "2026-12-21T18:15:56Z",
+  "seconds": 21,
+  "verify_seconds_after_deploy": 11
+}
