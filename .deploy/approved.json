@@ -1,8 +1,8 @@
 {
   "project": "eshtaghal-min-elbait",
-  "version": "39d56ecb3d0d",
-  "commit": "39d56ecb3d0d849064d1fa0ad25f92ac0efcb0b1",
-  "tree_hash": "24fc00da6cb430345b0022107706c89bf8d76c081d391f16520b6def44946ff6",
+  "version": "6ef560a6b999",
+  "commit": "6ef560a6b999e2fd8d540a94002605d4a6c99333",
+  "tree_hash": "47fd321319abeb52d3b4ed1770889c52597c25af40715ee99dc42aafb468a750",
   "files": [
     "404.html",
     "app.js",
@@ -41,11 +41,15 @@
     "sami-a11y-3.js",
     "sami-a11y.js",
     "sami-actions.js",
+    "sami-color-icon.css",
+    "sami-color-icon.js",
     "sami-colors.js",
     "sami-header.js",
     "sami-icons.css",
     "sami-icons.js",
     "sami-nav.js",
+    "sami-theme-adapter.css",
+    "sami-theme-apply.js",
     "sami-themes.css",
     "sami-ui.css",
     "sami-ui.js",
@@ -58,7 +62,7 @@
     "tools.js",
     "tools/index.html"
   ],
-  "approved_at": "2026-12-21T18:15:35Z",
+  "approved_at": "2026-12-21T19:27:39Z",
   "approved_by": "approve.mjs",
-  "snapshot": "/workspace/fix/eshtaghal-min-elbait/.deploy/approved/39d56ecb3d0d/eshtaghal-min-elbait-39d56ecb3d0d.tar.gz"
+  "snapshot": "/workspace/fix/eshtaghal-min-elbait/.deploy/approved/6ef560a6b999/eshtaghal-min-elbait-6ef560a6b999.tar.gz"
 }
