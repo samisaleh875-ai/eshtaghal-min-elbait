@@ -565,6 +565,9 @@
     var root = host.shadowRoot || host;
     var b = root.querySelector('button[aria-controls], button[aria-expanded]');
     if (!b) return;
+    /* ٢٠ ديسمبر: لو الزر أصلاً «Aa» نص من غير أطفال — سيبنا منه (opt-out طبيعي) */
+    if (b.childElementCount === 0 && (b.textContent || '').trim() === 'Aa') return;
+    if (b.getAttribute('data-a11y-native') === '1') return;
     var lab = b.getAttribute('aria-label') || '';
     /* ٢٠ ديسمبر: الأيقونة بقت «Aa» بدل رسمة الشخص — سامي طلب كده */
     /* 20 Dec: any child (site logo / svg / walking person) is removed; the trigger is text only */
