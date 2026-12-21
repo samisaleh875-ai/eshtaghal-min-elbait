@@ -104,10 +104,7 @@
   }
   if (w.matchMedia && w.matchMedia('(display-mode: standalone)').matches) showInstall(false);
 
-  /* ---------- خدمة عدم الاتصال ---------- */
-  if ('serviceWorker' in navigator) {
-    w.addEventListener('load', function () {
-      navigator.serviceWorker.register('/sw.js').catch(function () {});
-    });
-  }
+  /* ---------- خدمة عدم الاتصال: متوقفة بأمر سامي (٢١ ديسمبر) ----------
+     مفيش sw.js في الموقع. service worker على موقع بيتغير كل يوم بيعلّق الزوار
+     على نسخة قديمة. لو رجعنا له، يبقى بمشروع وخطة تحديث، مش بسطر هنا. */
 })(window, document);
