@@ -1,8 +1,8 @@
 {
   "project": "eshtaghal-min-elbait",
-  "version": "a076769c70a6",
-  "commit": "a076769c70a6d70a0d274fee067976582f0a757d",
-  "tree_hash": "48ef9d36069cc75142fcfb749614b99dc2b8b8625c2ded5c251bb24f7d89c919",
+  "version": "3a47efe3a96e",
+  "commit": "3a47efe3a96e05a6f2177bab4172eaf1579b2403",
+  "tree_hash": "b0a5385c0857ffe5569aebe4e004a2fe55b60fb87a19fad8553e40cab1db13bb",
   "files": [
     "404.html",
     "app.js",
@@ -26,19 +26,11 @@
     "contact/en/index.html",
     "contact/index.html",
     "counter.js",
-    "de/en/index.html",
-    "de/index.html",
     "download/eshtaghal-min-elbait.apk",
     "earn/index.html",
     "en/index.html",
     "en/manifest-en.webmanifest",
-    "es/en/index.html",
-    "es/index.html",
     "favicon.ico",
-    "fr/en/index.html",
-    "fr/index.html",
-    "id/en/index.html",
-    "id/index.html",
     "index.html",
     "jq-brand.css",
     "learn/index.html",
@@ -46,8 +38,6 @@
     "privacy/en/index.html",
     "privacy/index.html",
     "robots.txt",
-    "ru/en/index.html",
-    "ru/index.html",
     "sami-a11y-3.js",
     "sami-a11y.js",
     "sami-actions.js",
@@ -66,13 +56,9 @@
     "terms/en/index.html",
     "terms/index.html",
     "tools.js",
-    "tools/index.html",
-    "tr/en/index.html",
-    "tr/index.html",
-    "ur/en/index.html",
-    "ur/index.html"
+    "tools/index.html"
   ],
-  "approved_at": "2026-12-21T17:27:13Z",
+  "approved_at": "2026-12-21T17:39:21Z",
   "approved_by": "approve.mjs",
-  "snapshot": "/workspace/fix/eshtaghal-min-elbait/.deploy/approved/a076769c70a6/eshtaghal-min-elbait-a076769c70a6.tar.gz"
+  "snapshot": "/workspace/fix/eshtaghal-min-elbait/.deploy/approved/3a47efe3a96e/eshtaghal-min-elbait-3a47efe3a96e.tar.gz"
 }
