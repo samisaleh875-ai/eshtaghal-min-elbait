@@ -1,8 +1,8 @@
 {
   "project": "eshtaghal-min-elbait",
-  "version": "3a47efe3a96e",
-  "commit": "3a47efe3a96e05a6f2177bab4172eaf1579b2403",
-  "tree_hash": "b0a5385c0857ffe5569aebe4e004a2fe55b60fb87a19fad8553e40cab1db13bb",
+  "version": "400c0fd42b62",
+  "commit": "400c0fd42b62db3b45b253a439a5873fa5ee1dc4",
+  "tree_hash": "884834086caa5ebc36b590df884659c19c830760bacb944ea52b2679b26709e2",
   "files": [
     "404.html",
     "app.js",
@@ -58,7 +58,7 @@
     "tools.js",
     "tools/index.html"
   ],
-  "approved_at": "2026-12-21T17:39:21Z",
+  "approved_at": "2026-12-21T18:07:02Z",
   "approved_by": "approve.mjs",
-  "snapshot": "/workspace/fix/eshtaghal-min-elbait/.deploy/approved/3a47efe3a96e/eshtaghal-min-elbait-3a47efe3a96e.tar.gz"
+  "snapshot": "/workspace/fix/eshtaghal-min-elbait/.deploy/approved/400c0fd42b62/eshtaghal-min-elbait-400c0fd42b62.tar.gz"
 }
