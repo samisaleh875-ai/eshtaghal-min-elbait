@@ -1,0 +1,66 @@
+{
+  "gate": "deploy-gate",
+  "version": 1,
+  "project": "eshtaghal-min-elbait",
+  "ran_at": "2026-12-21T15:28:43Z",
+  "root": "/workspace/fix/eshtaghal-min-elbait",
+  "checks": [
+    {
+      "check": "core-files",
+      "result": "PASS",
+      "detail": "كل الملفات الأساسية موجودة (4)"
+    },
+    {
+      "check": "required-dirs",
+      "result": "PASS",
+      "detail": "المجلدات الأساسية موجودة (brand)"
+    },
+    {
+      "check": "approved-completeness",
+      "result": "PASS",
+      "detail": "الشجرة مطابقة للمعتمدة في الوجود (65 ملف)"
+    },
+    {
+      "check": "js-syntax",
+      "result": "PASS",
+      "detail": "صفر أخطاء صياغة (10 ملف JS)"
+    },
+    {
+      "check": "html-refs",
+      "result": "PASS",
+      "detail": "كل المراجع المحلية موجودة (1054 مرجع في 29 صفحة)"
+    },
+    {
+      "check": "secrets",
+      "result": "PASS",
+      "detail": "مفيش أسرار في الشجرة"
+    },
+    {
+      "check": "corrupt-files",
+      "result": "PASS",
+      "detail": "مفيش ملفات تالفة"
+    },
+    {
+      "check": "forbidden-files",
+      "result": "PASS",
+      "detail": "مفيش ملفات ممنوعة"
+    },
+    {
+      "check": "sanity",
+      "result": "PASS",
+      "detail": "index.html 74830 بايت · 65 ملف"
+    }
+  ],
+  "failures": [],
+  "warnings": [],
+  "stats": {
+    "files": 65,
+    "approved_files": 65,
+    "missing_vs_approved": 0,
+    "html_files": 29,
+    "refs_checked": 1054
+  },
+  "tree_hash": "a378f055aad2e8a7ff7b488d0f2a487d44df1bebd35b218fb9d35115be4f7c7c",
+  "result": "PASS",
+  "finished_at": "2026-12-21T15:28:43Z"
+}
