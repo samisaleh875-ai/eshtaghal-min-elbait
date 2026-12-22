@@ -13,7 +13,7 @@
   window.__samiCounter = 1;
 
   var SITE = 'eshtaghal';
-  var BASE = 'https://sami-counters.samisaleh875.workers.dev/api/count';
+  var BASE = '/counts.json';
   var VURL = BASE + '?site=' + SITE;
   var DURL = BASE + '?site=' + SITE + '-dl';
   var DEF = { v: null, t: null, dl: null };  /* مفيش أرقام احتياطية: الشريط مايظهرش غير لما يوصل رقم حقيقي */
