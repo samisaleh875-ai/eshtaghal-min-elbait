@@ -37,16 +37,16 @@
     + '.sh-toast{position:fixed;z-index:2147483602;inset-inline-start:50%;transform:translateX(-50%);bottom:24px;background:#14202b;color:#fff;padding:12px 18px;border-radius:12px;font-size:15px;line-height:1.6;max-width:calc(100vw - 32px);box-shadow:0 8px 26px rgba(0,0,0,.35);direction:rtl;text-align:right}'
     + '.sh-toast[hidden]{display:none}'
     + '.sami-hdr-own{position:sticky;top:0;z-index:900}';
+  var PALETTE = "data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23c9a227' stroke-width='1.7' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 3a9 9 0 1 0 0 18c1.2 0 2-.9 2-2 0-1-.7-1.6-1.4-2.2-.5-.5-.6-1.2-.2-1.8.4-.6 1-1 1.8-1H16a5 5 0 0 0 5-5c0-3.3-4-6-9-6Z'/%3E%3Ccircle cx='8' cy='10' r='1.1' fill='%23c9a227' stroke='none'/%3E%3Ccircle cx='12' cy='7.5' r='1.1' fill='%23c9a227' stroke='none'/%3E%3Ccircle cx='16' cy='10' r='1.1' fill='%23c9a227' stroke='none'/%3E%3C/svg%3E";
   var CSS2 = ''
     + 'html{--sh-icon:url("' + ICON + '")}'
-    + '.stdhdr-name::before,.sh-brand b::before,.brand::before,.site-name::before,.brand h1::before{'
-    + 'content:"";display:inline-block;width:40px;height:40px;background:var(--sh-icon) center/cover no-repeat;'
-    + 'border-radius:10px;margin-inline-end:8px;vertical-align:middle}'
+    + '.stdhdr-name::before,.sh-brand b::before,.brand::before,.site-name::before,.brand h1::before{content:none!important;display:none!important}'
+    + 'html{--sh-palette:url("' + PALETTE + '")}'
     + '#stdColors,[data-sami-colors],.stdhdr-colors,#colorBtn{'
-    + 'background-image:var(--sh-icon)!important;background-size:26px 26px!important;background-repeat:no-repeat!important;'
+    + 'background-image:var(--sh-palette)!important;background-size:22px 22px!important;background-repeat:no-repeat!important;'
     + 'background-position:center!important;border-radius:10px!important}'
     + '#stdColors>*,[data-sami-colors]>*,.stdhdr-colors>*{opacity:0!important}'
-    + '#themebtn{background-image:var(--sh-icon)!important;background-size:26px 26px!important;background-repeat:no-repeat!important;'
+    + '#themebtn{background-image:var(--sh-palette)!important;background-size:22px 22px!important;background-repeat:no-repeat!important;'
     + 'background-position:center!important;border-radius:10px!important}'
     + '#themebtn>*{opacity:0!important}'
     + '#stdColors{display:none!important}'
@@ -225,23 +225,24 @@
         if (brand.parentNode) brand.parentNode.insertBefore(img, brand);
       }
     }
-    // ٢) زر الألوان ياخد أيقونة الموقع
+    // ٢) زر الألوان ياخد أيقونة لوحة ألوان (مش أيقونة الموقع)
     var cb = h.querySelector('[data-sami-colors], #stdColors, #colorBtn');
     if (cb) {
       var cur = cb.querySelector('img.sami-cb-ico');
+      if (cur && cur.getAttribute('src') !== PALETTE) { cur.setAttribute('src', PALETTE); cur.style.objectFit = 'contain'; }
       if (!cur) {
         cb.innerHTML = '';
         var im = document.createElement('img');
-        im.src = ICON; im.className = 'sami-cb-ico'; im.alt = 'الألوان';
-        im.style.cssText = 'width:26px;height:26px;border-radius:7px;object-fit:cover;display:block';
+        im.src = PALETTE; im.className = 'sami-cb-ico'; im.alt = 'الألوان';
+        im.style.cssText = 'width:22px;height:22px;border-radius:7px;object-fit:contain;display:block';
         cb.appendChild(im);
       }
     }
     // ٢ب) نفس الأيقونة على زر القمر (#themebtn) — inline عشان يتغلب على أي !important في الموقع
     var tb = h.querySelector('#themebtn, .themebtn');
     if (tb) {
-      tb.style.setProperty('background-image', 'url("' + ICON + '")', 'important');
-      tb.style.setProperty('background-size', '26px 26px', 'important');
+      tb.style.setProperty('background-image', 'url("' + PALETTE + '")', 'important');
+      tb.style.setProperty('background-size', '22px 22px', 'important');
       tb.style.setProperty('background-repeat', 'no-repeat', 'important');
       tb.style.setProperty('background-position', 'center', 'important');
       tb.style.setProperty('border-radius', '10px', 'important');
