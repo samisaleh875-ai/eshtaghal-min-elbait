@@ -220,3 +220,7 @@ html[lang="en"] #sites .xcard:after{content:"Open the site ↗"}
 footer,footer *{font-size:max(16px,1em)!important}
 /* إصلاح تباين (ألوان فقط) — ٢١ ديسمبر ٢٠٢٦ */
 .appbox small, .out span, .muted{color:#5d6c64!important}
+
+/* سطر الصدقة ذهبي، والحقوق فاتح تحته */
+.sami-f-charity{color:#8a5f0e;font-weight:800;font-size:15px;margin:8px 0 2px}
+.sami-f-copy{color:#49616f}
