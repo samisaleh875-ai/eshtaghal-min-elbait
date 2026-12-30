@@ -27,7 +27,7 @@
 | البند | القيمة |
 |---|---|
 | مشروع Cloudflare Pages | **`eshtaghal-min-elbait`** |
-| الدومين | `eshtaghal-min-elbait.pages.dev` |
+| الدومين | `samisaleh875-ai.github.io/eshtaghal-min-elbait` |
 | الفرع | `main` |
 | المسار | الجذر |
 | اللي بينشر | النشر المباشر (البوابة) — المستودع ده مرآة |

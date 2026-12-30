@@ -1,6 +1,6 @@
 # اشتغل من البيت
 
-**الموقع الحيّ:** https://eshtaghal-min-elbait.pages.dev
+**الموقع الحيّ:** https://samisaleh875-ai.github.io/eshtaghal-min-elbait
 **الاستضافة:** Cloudflare Pages — اسم المشروع `eshtaghal-min-elbait`
 **المستودع ده هو المصدر:** أي تعديل على الموقع يبدأ من هنا، والنشر من هنا. مفيش تعديل مباشر على Cloudflare بعد كده.
 
@@ -12,7 +12,7 @@ npx wrangler pages deploy . --project-name eshtaghal-min-elbait --branch main
 ```
 
 محتاج توكن Cloudflare بصلاحية **Cloudflare Pages: Edit**. التوكن في خزنة سامي، ومش موجود في المستودع.
-اللينك `https://eshtaghal-min-elbait.pages.dev` بيفضل زي ما هو لأنه مربوط باسم المشروع، مش بالنشرة.
+اللينك `https://samisaleh875-ai.github.io/eshtaghal-min-elbait` بيفضل زي ما هو لأنه مربوط باسم المشروع، مش بالنشرة.
 
 **مفيش نشر تلقائي مع كل push.** النشر قرار بيتاخد بالأمر اللي فوق.
 
