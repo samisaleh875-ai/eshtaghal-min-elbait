@@ -66,8 +66,8 @@
     sheet.innerHTML = '<div class="nx-in" role="dialog" aria-modal="true">' +
       '<button class="nx-x" type="button" aria-label="close">×</button>' +
       '<h3>' + T.langTitle + '</h3>' +
-      '<a class="nx-opt' + (IS_EN ? '' : ' on') + '" href="/' + tail + '">' + T.ar + ' <small>' + T.arSub + '</small></a>' +
-      '<a class="nx-opt' + (IS_EN ? ' on' : '') + '" href="/en/' + tail + '">' + T.en + ' <small>' + T.enSub + '</small></a>' +
+      '<a class="nx-opt' + (IS_EN ? '' : ' on') + '" href="https://samisaleh875-ai.github.io/rawafed/eshtaghal/' + tail + '">' + T.ar + ' <small>' + T.arSub + '</small></a>' +
+      '<a class="nx-opt' + (IS_EN ? ' on' : '') + '" href="https://samisaleh875-ai.github.io/rawafed/eshtaghal/en/index.html' + tail + '">' + T.en + ' <small>' + T.enSub + '</small></a>' +
       '<p class="nx-note">' + T.note + '</p></div>';
     d.body.appendChild(sheet);
     sheet.addEventListener('click', function (e) {
